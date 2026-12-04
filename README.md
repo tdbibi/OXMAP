@@ -2,4 +2,4 @@
 
 Characters: Luigi,Wario,Mummy,BB Mario,BB Luigi,Koopa
 
-[Final](https://mega.nz/file/XnBUEZzL#nEth5Z4lOI36HJa4l0lbpYoyuEx6CxSipw_uSYi6I3Y)
+[Final](https://mega.nz/file/TnAnwDyJ#p-4afRCw7cHpAGnQxIramD7GuuF2qg0OLZDSLGLSaQU)
